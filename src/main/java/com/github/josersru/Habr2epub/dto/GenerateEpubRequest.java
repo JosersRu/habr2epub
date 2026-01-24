@@ -8,6 +8,5 @@ import java.util.List;
 
 public class GenerateEpubRequest {
     private List<String> links;
-    private boolean zip;
     private String userAgent;
 }
