@@ -11,7 +11,7 @@ import okhttp3.Response;
 import org.springframework.stereotype.Service;
 
 import java.io.IOException;
-
+import java.util.List;
 
 @Service
 @RequiredArgsConstructor
@@ -46,8 +46,9 @@ public class DownloaderService {
         }
     }
 
-//    public byte[] downloadBinary(String url) {
-//
-//    }
+    public byte[] downloadImages(List<String> imageUrls) {
+
+        return new byte[0];
+    }
 
 }

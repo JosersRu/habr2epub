@@ -9,6 +9,4 @@ import java.util.List;
 public class SourcePage {
     private String url;
     private String html;
-    private String finalUrl;
-    private String contentType;
 }
